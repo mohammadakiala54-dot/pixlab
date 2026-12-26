@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build with Buildozer
-        uses: ArtemSBulgakov/buildozer-action@v1
+        uses: ArtemSBulgakov/buildozer-action@v2
         with:
           workdir: .
           buildozer_version: stable
@@ -16,4 +16,3 @@ jobs:
         with:
           name: pixlab-apk
           path: bin/*.apk
-
